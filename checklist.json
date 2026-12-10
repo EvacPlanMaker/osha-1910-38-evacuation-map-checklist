@@ -1,0 +1,80 @@
+{
+  "name": "OSHA 1910.38 & NFPA 101 Evacuation Map Pre-Inspection Checklist",
+  "version": "1.0.0",
+  "license": "MIT",
+  "maintainer": "EvacPlanMaker (https://evacplanmaker.com)",
+  "disclaimer": "Preparation reference only. Final approval always rests with the local Authority Having Jurisdiction (AHJ) / Fire Marshal.",
+  "references": [
+    {
+      "code": "OSHA 29 CFR 1910.38",
+      "title": "Emergency Action Plans",
+      "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.38"
+    },
+    {
+      "code": "OSHA EAP eTool",
+      "title": "Floorplan Elements",
+      "url": "https://www.osha.gov/etools/evacuation-plans-procedures/eap/elements/floorplan"
+    },
+    {
+      "code": "NFPA 101",
+      "title": "Life Safety Code",
+      "url": "https://www.nfpa.org/codes-and-standards/all-codes-and-standards/101"
+    },
+    {
+      "code": "ISO 23601",
+      "title": "Safety Identification — Escape and Evacuation Plan Signs",
+      "url": "https://www.iso.org/standard/80678.html"
+    }
+  ],
+  "checks": [
+    {
+      "id": "you-are-here-pin",
+      "category": "orientation",
+      "severity": "mandatory",
+      "standard": "ISO 23601 / OSHA 1910.38",
+      "requirement": "Place an unmistakable 'YOU ARE HERE' marker at the exact physical posting point."
+    },
+    {
+      "id": "heads-up-door-rotation",
+      "category": "orientation",
+      "severity": "mandatory",
+      "standard": "ISO 23601 / NFPA 101",
+      "requirement": "Rotate each room or corridor sheet (0/90/180/270 degrees) so the top of the diagram matches the viewer's facing direction while keeping all text and symbols upright."
+    },
+    {
+      "id": "primary-exit-route",
+      "category": "egress",
+      "severity": "mandatory",
+      "standard": "OSHA 29 CFR 1910.38 / NFPA 101",
+      "requirement": "Draw a clear, continuous primary evacuation path leading to the nearest safe exit or stairwell."
+    },
+    {
+      "id": "secondary-exit-route",
+      "category": "egress",
+      "severity": "mandatory",
+      "standard": "OSHA 29 CFR 1910.38 / NFPA 101",
+      "requirement": "Provide a visually distinct secondary/alternate evacuation route in case the primary path is obstructed."
+    },
+    {
+      "id": "safety-equipment-symbols",
+      "category": "symbols",
+      "severity": "mandatory",
+      "standard": "ISO 7010 / NFPA 170",
+      "requirement": "Plot fire extinguishers, alarm pull stations, first aid/AEDs, and relevant shutoffs using standardized symbols accompanied by a complete legend."
+    },
+    {
+      "id": "assembly-point-and-header",
+      "category": "poster",
+      "severity": "mandatory",
+      "standard": "OSHA 29 CFR 1910.38",
+      "requirement": "Include outdoor assembly point location, building/floor/room ID, emergency contact instructions, and revision date."
+    },
+    {
+      "id": "print-resolution-legibility",
+      "category": "print",
+      "severity": "recommended",
+      "standard": "ISO 23601",
+      "requirement": "Export high-contrast vector PDF or 300 DPI print sheet sized appropriately (US Letter, Tabloid, A4, or A3) with unobstructed margins."
+    }
+  ]
+}
